@@ -4,7 +4,7 @@
 
 🚀 **MuleSoft Certified Developer | Java & Spring Boot Enthusiast | Integration Specialist**  
 
-I’m a software professional with **8+ years of experience** in building scalable enterprise applications and API-driven integrations. Skilled in **MuleSoft, Java, Spring Boot, REST/SOAP web services, and DataWeave**, I enjoy solving integration challenges and designing efficient solutions for banking, financial, energy, and manufacturing domains.
+I’m a software professional with **9+ years of experience** in building scalable enterprise applications and API-driven integrations. Skilled in **MuleSoft, Java, Spring Boot, REST/SOAP web services, and DataWeave**, I enjoy solving integration challenges and designing efficient solutions for banking, financial, energy, and manufacturing domains.
 
 ---
 
