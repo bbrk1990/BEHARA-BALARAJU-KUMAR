@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://linkedin.com/in/balaraju-kumar">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:balaraju.kumar@example.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Hyderabad%20%2F%20Visakhapatnam%2C%20IN-1e293b?style=for-the-badge" alt="Location" />
@@ -32,32 +32,34 @@ Software Engineer with **9+ years of experience** building, upgrading, and suppo
     <td width="50%" valign="top">
       <h4>🔍 Splunk Trace-ID RCA Agent</h4>
       <p>An automated root-cause analysis agent built for production support and SRE workflows.</p>
+      <p><img src="./assets/splunk-rca-flow.svg" alt="Splunk Trace-ID RCA Agent Workflow" width="100%" /></p>
       <ul>
         <li>Accepts a <code>correlationId</code> / <code>traceId</code> and queries Splunk logs across API-led layers (XAPI → PAPI → SAPI).</li>
         <li>Correlates failure points, HTTP/connector errors, stack traces, and latency bottlenecks into a single timeline.</li>
         <li>Outputs a structured incident summary and probable root cause to reduce manual log-diving and MTTR.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" />
-        <img src="https://img.shields.io/badge/MuleSoft-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI%20Agent-4F46E5?style=flat-square" />
+        <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
+        <img src="https://img.shields.io/badge/MuleSoft-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" alt="MuleSoft" />
+        <img src="https://img.shields.io/badge/AI%20Agent-4F46E5?style=flat-square" alt="AI Agent" />
       </p>
-      <p><a href="https://github.com/YOUR-USERNAME/splunk-rca-agent">View Repository →</a></p>
+      <p><a href="https://github.com/balaraju-kumar/splunk-rca-agent">View Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🧪 Automated MUnit Test Agent</h4>
       <p>An agentic workflow designed to accelerate unit testing and upgrade validation for Mule 4 applications.</p>
+      <p><img src="./assets/munit-agent-flow.svg" alt="Automated MUnit Test Agent Workflow" width="100%" /></p>
       <ul>
         <li>Parses Mule XML flows, DataWeave 2.0 transformations, and error-handling scopes.</li>
         <li>Generates MUnit test suites with mock processors, sample payloads, and assertions for happy and fault paths.</li>
-        <li>Cuts boilerplate effort when raising test coverage or validating runtime upgrades (e.g., Mule 4.9 / JDK 17).</li>
+        <li>Cuts boilerplate effort when raising test coverage or validating runtime upgrades (Mule 4.9 / JDK 17).</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/MUnit-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" />
-        <img src="https://img.shields.io/badge/DataWeave%202.0-0F172A?style=flat-square" />
-        <img src="https://img.shields.io/badge/Test%20Automation-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/MUnit-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" alt="MUnit" />
+        <img src="https://img.shields.io/badge/DataWeave%202.0-0F172A?style=flat-square" alt="DataWeave 2.0" />
+        <img src="https://img.shields.io/badge/Test%20Automation-10B981?style=flat-square" alt="Test Automation" />
       </p>
-      <p><a href="https://github.com/YOUR-USERNAME/munit-test-agent">View Repository →</a></p>
+      <p><a href="https://github.com/balaraju-kumar/munit-test-agent">View Repository →</a></p>
     </td>
   </tr>
 </table>
@@ -99,6 +101,6 @@ Software Engineer with **9+ years of experience** building, upgrading, and suppo
 ### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=balaraju-kumar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balaraju-kumar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
