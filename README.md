@@ -1,54 +1,104 @@
-# BEHARA-BALARAJU-KUMAR
+<!-- Dynamic SVG Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=180&section=header&text=Balaraju%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Senior%20MuleSoft%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20SRE%20%26%20AI%20Automation&descAlignY=62&descSize=16&animation=fadeIn" alt="Header Banner" />
+</p>
 
-# Hi there, I'm Balaraju 👋
-
-🚀 **MuleSoft Certified Developer | Java & Spring Boot Enthusiast | Integration Specialist**  
-
-I’m a software professional with **9+ years of experience** in building scalable enterprise applications and API-driven integrations. Skilled in **MuleSoft, Java, Spring Boot, REST/SOAP web services, and DataWeave**, I enjoy solving integration challenges and designing efficient solutions for banking, financial, energy, and manufacturing domains.
-
----
-
-## 🛠️ Tech Stack & Skills
-- **Integration & APIs**: MuleSoft ESB (3.x & 4.x), Anypoint Studio, RAML, API Manager, DataWeave, MUnit  
-- **Programming**: Java, J2EE  
-- **Frameworks**: Spring Boot, Spring MVC, Hibernate, JPA  
-- **Web Services**: REST, SOAP, WSDL  
-- **Databases**: Oracle, DB2  
-- **Servers**: Apache Tomcat, IBM WebSphere  
-- **Tools**: Eclipse, Spring Tool Suite, Vanguard, ParaSoft  
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Hyderabad%20%2F%20Visakhapatnam%2C%20IN-1e293b?style=for-the-badge" alt="Location" />
+</p>
 
 ---
 
-## 💼 Professional Experience
-- **Software Engineer II (Integration Developer)** – *Bank of America, Mumbai* (Nov 2021 – Present)  
-  - Designed & developed MuleSoft workflows for POS system integrations.  
-  - Built RAML APIs, implemented DataWeave transformations & MUnit tests.  
+### About Me
 
-- **Senior Consultant** – *Capgemini, Pune* (Jun 2021 – Sep 2021)  
+Software Engineer with **9+ years of experience** building, upgrading, and supporting enterprise API integrations and backend services across banking, energy, and manufacturing domains.
 
-- **Senior Associate Consultant** – *Infosys, Pune* (Jul 2019 – Jun 2021)  
-
-- **Software Engineer** – *Yash Technologies, Hyderabad* (Mar 2017 – Jul 2019)  
+- **Core Focus:** MuleSoft (Mule 4.x), API-led Connectivity (Experience / Process / System layers), Java, Spring Boot, and Site Reliability Engineering (SRE).
+- **Recent Platform Work:** Executed runtime and platform upgrades from **Mule 4.6.7 to 4.9.20** and **JDK 8 to JDK 17**, improving long-term supportability, dependency hygiene, and production stability.
+- **Current Exploration:** Applying local AI agents and automation to practical engineering pain points—incident root-cause analysis, automated test generation, and developer productivity.
 
 ---
 
-## 📊 GitHub Stats
-![Balaraju's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=tokyonight)  
+### Featured AI & Engineering Agents
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YourGitHubUsername&layout=compact&theme=tokyonight)  
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔍 Splunk Trace-ID RCA Agent</h4>
+      <p>An automated root-cause analysis agent built for production support and SRE workflows.</p>
+      <ul>
+        <li>Accepts a <code>correlationId</code> / <code>traceId</code> and queries Splunk logs across API-led layers (XAPI → PAPI → SAPI).</li>
+        <li>Correlates failure points, HTTP/connector errors, stack traces, and latency bottlenecks into a single timeline.</li>
+        <li>Outputs a structured incident summary and probable root cause to reduce manual log-diving and MTTR.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" />
+        <img src="https://img.shields.io/badge/MuleSoft-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI%20Agent-4F46E5?style=flat-square" />
+      </p>
+      <p><a href="https://github.com/YOUR-USERNAME/splunk-rca-agent">View Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧪 Automated MUnit Test Agent</h4>
+      <p>An agentic workflow designed to accelerate unit testing and upgrade validation for Mule 4 applications.</p>
+      <ul>
+        <li>Parses Mule XML flows, DataWeave 2.0 transformations, and error-handling scopes.</li>
+        <li>Generates MUnit test suites with mock processors, sample payloads, and assertions for happy and fault paths.</li>
+        <li>Cuts boilerplate effort when raising test coverage or validating runtime upgrades (e.g., Mule 4.9 / JDK 17).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/MUnit-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" />
+        <img src="https://img.shields.io/badge/DataWeave%202.0-0F172A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Test%20Automation-10B981?style=flat-square" />
+      </p>
+      <p><a href="https://github.com/YOUR-USERNAME/munit-test-agent">View Repository →</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📚 Education
-- 🎓 MCA – Osmania University (2015)  
-- 🎓 B.Sc. Computer Science (2012)  
+### Technical Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Integration & APIs** | MuleSoft (Mule 4.x / 4.9, 3.9), DataWeave 2.0, Anypoint Platform, Anypoint Code Builder, RAML 0.8/1.0, MUnit, REST & SOAP |
+| **Backend & Scripting** | Java (JDK 8 / 17), Spring Boot, Spring MVC/JPA, SQL (Oracle / DB2), PowerShell |
+| **SRE, CI/CD & Cloud** | Splunk, Jenkins, Apache Maven, Performance Testing, Docker, Kubernetes, Git |
+| **AI & Local Tooling** | Agentic Workflows, Local LLMs, DataWeave CLI (`dw`), VS Code Automation |
 
 ---
 
-## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/yourlinkedin)  
-📧 Email: raju.2016mca@gmail.com  
+### Experience Snapshot
+
+- **Bank of America (BA Continuum India)** — *Software Engineer II*  
+  Enterprise API design and integration, Mule 4.6.7 → 4.9.20 & JDK 8 → JDK 17 upgrades, SRE stability, and production support automation.
+- **Capgemini** — *Senior Consultant*  
+  MuleSoft architecture PoCs, reusable custom loggers, Java components, and banking card services integrations.
+- **Infosys** — *Senior Associate Consultant*  
+  End-to-end API-led connectivity (System, Process, Experience APIs), RAML design, DataWeave transformations, and MUnit test coverage.
+- **YASH Technologies** — *Software Engineer*  
+  Migrated legacy Java applications to Spring Boot microservices, REST/RAML APIs, and relational database integrations.
 
 ---
 
-⭐️ From [Balaraju](https://github.com/YourGitHubUsername)
+### Certifications & Education
+
+- **MuleSoft Certified Developer – Level 1** (Mule 4 & Mule 3)
+- **Master of Computer Applications (MCA)** — Osmania University
+- **B.Sc. Computer Science** — Andhra University
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
